@@ -115,7 +115,10 @@
     {
       "video": "videos/w-bio.mp4",
       "caption": "Link en bio. Le picas y te abre un PDF que nadie puede leer en el celular 😅\n\nTu cliente merece algo mejor.\n\nEn Kryntex hacemos páginas con el diseño de tu negocio. Y si quieres, le sumamos una recepcionista que contesta tus llamadas.\n\nTú eliges.\n\nHaz tu diagnóstico en kryntex.mx\n\n#Monterrey #NegociosMonterrey #Emprendedores #PequenosNegocios #PaginaWeb",
-      "publicado": null
+      "publicado": {
+        "fecha": "2026-12-26 14:22 America/Monterrey",
+        "id": "18164954296508545"
+      }
     },
     {
       "video": "videos/r-perdidas.mp4",
