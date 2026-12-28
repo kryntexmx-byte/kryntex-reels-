@@ -131,7 +131,10 @@
     {
       "video": "videos/w-foto.mp4",
       "caption": "¿Todavía mandas tu menú en foto por WhatsApp? Uno por uno, cliente por cliente 📸\n\nCon tu página, tu menú, tus precios y tu ubicación están en un solo link.\n\nLa puedes tener sola o con una recepcionista que contesta tus llamadas. Tú eliges.\n\nHaz tu diagnóstico en kryntex.mx\n\n#Monterrey #NegociosMonterrey #Emprendedores #PequenosNegocios #PaginaWeb",
-      "publicado": null
+      "publicado": {
+        "fecha": "2026-12-28 14:22 America/Monterrey",
+        "id": "18087034100556520"
+      }
     },
     {
       "video": "videos/r-domingo.mp4",
@@ -209,7 +212,10 @@
     {
       "video": "videos/s-calle.mp4",
       "caption": "Misma calle, mismos tacos, un año después 🌮\n\nLa única diferencia fue quién contestó el teléfono.\n\nPásaselo a tu taquero, le va a doler tantito.\n\n#Monterrey #NegociosMonterrey #Taqueria #Emprendedores #PixelArt",
-      "publicado": null,
+      "publicado": {
+        "fecha": "2026-12-28 14:22 America/Monterrey",
+        "id": "18149378326613112"
+      },
       "fecha": "2026-12-28"
     },
     {
