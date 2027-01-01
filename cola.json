@@ -163,7 +163,10 @@
     {
       "video": "videos/w-esta.mp4",
       "caption": "Esta página es de una pizzería. Esta, de una heladería. Esta, de una florería 🍕🍦🌹\n\nNinguna se parece a otra, porque cada negocio tiene su propio diseño.\n\n¿Cómo se vería el tuyo? Lo puedes tener solo o con una recepcionista que contesta tus llamadas. Tú eliges.\n\nHaz tu diagnóstico en kryntex.mx\n\n#Monterrey #NegociosMonterrey #Emprendedores #PequenosNegocios #PaginaWeb",
-      "publicado": null
+      "publicado": {
+        "fecha": "2027-01-01 14:22 America/Monterrey",
+        "id": "18124409512996012"
+      }
     },
     {
       "video": "videos/r-ella.mp4",
@@ -209,13 +212,19 @@
     {
       "video": "videos/f-anio-r.mp4",
       "caption": "Propósito de Año Nuevo: no dejar ni una llamada sin contestar 🎆\n\nCon Kryntex instalamos una recepcionista que contesta a la hora que sea, agenda en tu calendario y cada semana te mandamos el resumen por WhatsApp.\n\nAño nuevo, negocio que contesta.\n\nFeliz Año Nuevo\n\nHaz tu diagnóstico en kryntex.mx\n\n#Monterrey #NegociosMonterrey #Emprendedores #PequenosNegocios #Recepcionista #AñoNuevo",
-      "publicado": null,
+      "publicado": {
+        "fecha": "2027-01-01 14:22 America/Monterrey",
+        "id": "18133954879916676"
+      },
       "fecha": "2027-01-01"
     },
     {
       "video": "videos/f-anio-w.mp4",
       "caption": "10, 9, 8, ¿tu negocio ya tiene su página? 🎆\n\nCada negocio con su propio diseño. Este año, que te encuentren.\n\nLa puedes tener sola o con una recepcionista que contesta tus llamadas. Tú eliges.\n\nFeliz Año Nuevo\n\nHaz tu diagnóstico en kryntex.mx\n\n#Monterrey #NegociosMonterrey #Emprendedores #PequenosNegocios #PaginaWeb #AñoNuevo",
-      "publicado": null,
+      "publicado": {
+        "fecha": "2027-01-01 14:22 America/Monterrey",
+        "id": "18014850176988507"
+      },
       "fecha": "2027-01-01"
     },
     {
